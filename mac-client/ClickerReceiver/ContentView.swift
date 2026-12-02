@@ -3,7 +3,8 @@
 //  ClickerReceiver
 //
 //  Created by 김나영 on 9/8/26.
-// dd
+//
+// dddd
 
 import Foundation
 import SwiftUI
