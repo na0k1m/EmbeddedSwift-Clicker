@@ -86,7 +86,7 @@ class GitManager: ObservableObject {
             let data = pipe.fileHandleForReading.readDataToEndOfFile()
             if let output = String(data: data, encoding: .utf8) {
                 if task.terminationStatus == 0 {
-                    print("[\(path)] ✅ 푸시 성공:\n\(output)")
+                    print("[\(path)]\n\(output)")
                 } else {
                     print("[\(path)] ⚠️ 완료 (상태코드 \(task.terminationStatus)):\n\(output)")
                 }
