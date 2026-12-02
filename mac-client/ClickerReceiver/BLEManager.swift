@@ -65,7 +65,7 @@ class BLEManager: NSObject, ObservableObject, CBCentralManagerDelegate, CBPeriph
     
     // 연결 성공 시 특성(FFE1) 찾기
     func centralManager(_ central: CBCentralManager, didConnect peripheral: CBPeripheral) {
-        print("✅ 연결 완료!")
+        print("✅ 연결 완료!!!")
         DispatchQueue.main.async { self.isConnected = true }
         peripheral.delegate = self
         peripheral.discoverServices([CBUUID(string: "FFE0")])
@@ -98,7 +98,7 @@ class BLEManager: NSObject, ObservableObject, CBCentralManagerDelegate, CBPeriph
             for characteristic in characteristics {
                 if characteristic.uuid == CBUUID(string: "FFE1") {
                     peripheral.setNotifyValue(true, for: characteristic)
-                    print("📬 신호 수신 준비 완료!")
+                    print("📬 신호 수신 준비 완료!!!")
                 }
             }
         }
