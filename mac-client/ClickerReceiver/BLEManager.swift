@@ -114,7 +114,7 @@ class BLEManager: NSObject, ObservableObject, CBCentralManagerDelegate, CBPeriph
         if characteristic.uuid == CBUUID(string: "FFE1") {
             // 버튼 클릭 데이터 (FFE1)
             if firstByte == 1 {
-                print("🔘 클리커 눌림!")
+                print("🔘 클리커 눌려따~~!!!")
                 DispatchQueue.main.async {
                     self.onPushTriggered?()
                 }

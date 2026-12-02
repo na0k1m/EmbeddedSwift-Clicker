@@ -39,11 +39,11 @@ class GitManager: ObservableObject {
     }
     
     func pushAll() {
-        print("🚀 등록된 모든 폴더에 대해 git push 시작...")
+        print("🚀 등록된 모든 폴더에 대해 git push 시작합니데이...")
         for folder in targetFolders {
             push(at: folder)
         }
-        print("✅ 모든 폴더 push 작업 완료!")
+        print("✅ 모든 폴더 push 작업 완료~~~!!!!")
     }
     
     private func push(at path: String) {
