@@ -4,7 +4,7 @@
 //
 //  Created by 김나영 on 9/8/26.
 //
-// ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅣㅇㅇㅇㅇㅇㅣㅣㅣㅣㅣㅇㄹㅇㅇㅇㅇ
+// 수정
 
 import Foundation
 import SwiftUI
