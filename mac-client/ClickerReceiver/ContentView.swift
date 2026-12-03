@@ -4,7 +4,7 @@
 //
 //  Created by 김나영 on 9/8/26.
 //
-// 수정 크리스탈
+// 수정 크리스탈 ㅎㅎ
 
 import Foundation
 import SwiftUI
